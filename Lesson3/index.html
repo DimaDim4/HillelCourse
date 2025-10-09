@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <table border="1px solid black" cellpadding="2" cellspacing="0">
+        <caption>Fruit Inventory</caption>
+        <thead>
+            <tr>
+                <th>name</th>
+                <th>qty</th>
+                <th>price</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>apple</td>
+                <td rowspan="2">10</td>
+                <td>$1.00</td>
+            </tr>
+            <tr>
+                <td>blackberry</td>
+                <td>$2.00</td>
+            </tr>
+                        <tr>
+                <td>orange</td>
+                <td>14</td>
+                <td>$2.00</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td></td>
+                <td>46</td>
+                <td>$58.00</td>
+            </tr>
+        </tfoot>
+    </table> -->
+    <form action="/index.html" method="post" style="display: flex; flex-direction: column; gap: 14px;">
+        <label for="username1">Username:</label>
+        <input type="text" placeholder="Enter your username" name="username1">
+        <label for="password1">Password:</label>
+        <input type="password" placeholder="Enter your password" name="password1">
+        <label>
+            Username:
+            <input type="text" placeholder="Enter your username">
+        </label>
+        <label>
+            Password:
+            <input type="password" placeholder="Enter your password">
+        </label>
+        <label>
+            Number:
+            <input type="number" placeholder="Type something">
+        </label>
+        <label>
+            Email:
+            <input type="email" placeholder="Type something">
+        </label>
+        <label>
+            Checkbox1:
+            <input type="checkbox">
+        </label>
+        <label>
+            Checkbox2:
+            <input type="checkbox">
+        </label>
+        <label>
+            Checkbox3:
+            <input type="checkbox">
+        </label>
+        <label>
+            Radio1:
+            <input type="radio" name="radio">
+        </label>
+        <label>
+            Radio2:
+            <input type="radio" name="radio" disabled>
+        </label>    
+        <label>
+            Radio3:
+            <input type="radio" name="radio" checked>
+        </label>
+        <label>
+            File:
+            <input type="file">
+        </label>
+        <label>
+            Color:
+            <input type="color">
+        </label>
+        <label>
+            Date:
+            <input type="date">
+        </label>
+        <label>
+            Datetime:
+            <input type="datetime-local">
+        </label>
+        <label>
+            Hidden:
+            <input type="hidden" value="321456">
+        </label>
+        <label>
+            Range:
+            <input type="range">
+        </label>
+        <label>
+            Tel:
+            <input type="tel" placeholder="+380">
+        </label>
+        <label>
+            Button:
+            <input type="button" value="OK">
+        </label>
+        <label>
+            Submit:
+            <input type="submit" value="S">
+        </label>
+        <label>
+            Reset:
+            <input type="reset" value="R">
+        </label>
+        <label>
+            Textarea:
+            <textarea rows="10" cols="10" placeholder="Type something"></textarea>
+        </label>
+
+
+        <label for="selection">Choose a fruit:</label>
+        <select id="selection" name="selection">
+            <option value="apple">Apple</option>
+            <option value="blackberry">Blackberry</option>
+            <option value="orange">Orange</option>
+            <optgroup label="Citrus Fruits">
+                <option value="lemon">Lemon</option>
+                <option value="lime">Lime</option>
+                <option value="grapefruit">Grapefruit</option>
+            </optgroup>
+        </select>
+
+        <label for="remember">Remember me</label>
+        <input type="checkbox" name="remember">
+    </form>
+</body>
+</html>
