@@ -1,0 +1,96 @@
+*{
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-style: normal;
+    font-size: 14px;
+    border: none;
+}
+@font-face {
+    font-family: 'Cera Pro Thin';
+    src: url('../fonts/CeraPro-Thin.woff2') format('woff2'),
+         url('../fonts/CeraPro-Thin.woff') format('woff'),
+         url('../fonts/CeraPro-Thin.ttf') format('truetype'),
+         url('../fonts/CeraPro-Thin.eot') format('embedded-opentype');
+         font-weight: 100;
+}
+@font-face {
+    font-family: 'Cera Pro Bold';
+    src: url('../fonts/CeraPro-Bold.woff2') format('woff2'),
+         url('../fonts/CeraPro-Bold.woff') format('woff'),
+         url('../fonts/CeraPro-Bold.ttf') format('truetype'),
+         url('../fonts/CeraPro-Bold.eot') format('embedded-opentype');
+         font-weight: 700;
+}
+
+Bold
+        .external {
+            color: #333;
+            text-decoration: overline;
+            background-color: rgb(255, 157, 0);
+        }
+#btn {
+    background-color: rgb(255, 157, 0);
+    color: #333;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+h2, h3, h4 {
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+body h2 {
+    color: salmon;
+}
+body h3 {
+    color: lightgreen;
+}
+body h4 {
+    color: lightblue;
+}
+
+
+
+/* селектори
+h3 {} тег селектор
+.hidder{} класс селектор
+#someID {} АЙді селектор
+[title="mytitle"] {} атрибут селектор
+h3#someID {} тег + айді селектор
+
+комбіновані
+p.text {} тег + класс
+div.box > span.price {} дочерний элемент
+div.box span.price {} вложенный элемент
+div.box + span.price {} соседний элемент
+div.box ~ span.price {} все соседние элементы
+
+Псевдо клас
+:hover {} при наведении
+:active {} при нажатии
+:focus {} при фокусе
+:first-child {} первый ребенок
+:last-child {} последний ребенок
+:nth-child(n) {} n-ый ребенок
+:nth-child(odd) {} нечетные дети
+:nth-child(even) {} четные дети
+
+Псевдо елемент
+::before {} перед элементом
+::after {} после элемента
+::first-letter {} первая буква
+::first-line {} первая строка
+::selection {} выделенный текст 
+
+Вага селекторів
+-- 00001: tag selektor, pseudoelement
+-- 00010: class selektor, pseudoclass, atribute selector
+-- 00100: id selektor
+-- 01000: inline style
+-- 10000: !important (DO NOT USE IT)
+*/
